@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>King Ruben Delos Santos | Portfolio</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0;
+
+            background: #0f172a;
+
+            color: #f1f5f9;
+
+        }
+
+        header {
+
+            background: #1e293b;
+
+            padding: 20px;
+
+            text-align: center;
+
+        }
+
+        header h1 {
+
+            margin: 0;
+
+        }
+
+        nav {
+
+            text-align: center;
+
+            padding: 10px;
+
+            background: #334155;
+
+        }
+
+        nav a {
+
+            margin: 0 15px;
+
+            color: #f1f5f9;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+        }
+
+        section {
+
+            padding: 40px;
+
+            max-width: 900px;
+
+            margin: auto;
+
+        }
+
+        h2 {
+
+            color: #38bdf8;
+
+        }
+
+        .card {
+
+            background: #1e293b;
+
+            padding: 20px;
+
+            margin-bottom: 20px;
+
+            border-radius: 10px;
+
+        }
+
+        footer {
+
+            text-align: center;
+
+            padding: 20px;
+
+            background: #1e293b;
+
+        }
+
+        .btn {
+
+            display: inline-block;
+
+            padding: 10px 20px;
+
+            background: #38bdf8;
+
+            color: #000;
+
+            border-radius: 5px;
+
+            text-decoration: none;
+
+            margin-top: 10px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>King Ruben D.C. Delos Santos</h1>
+
+    <p>Customer Service Representative | Healthcare Specialist | Entrepreneur</p>
+
+</header>
+
+<nav>
+
+    <a href="#about">About</a>
+
+    <a href="#experience">Experience</a>
+
+    <a href="#skills">Skills</a>
+
+    <a href="#achievements">Achievements</a>
+
+    <a href="#contact">Contact</a>
+
+</nav>
+
+<section id="about">
+
+    <h2>👤 About Me</h2>
+
+    <div class="card">
+
+        <p>
+
+            Dynamic and results-driven professional with a degree in Entrepreneurship and strong experience in 
+
+            healthcare customer service and business operations. Known for accuracy, efficiency, and a customer-first mindset.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section id="experience">
+
+    <h2>💼 Experience</h2>
+
+    <div class="card">
+
+        <h3>Customer Service Representative</h3>
+
+        <p><strong>HCL Technologies (2023 - Present)</strong></p>
+
+        <ul>
+
+            <li>Handled healthcare eligibility and CPAP supply orders</li>
+
+            <li>Ensured high accuracy in patient data processing</li>
+
+            <li>Top performer in productivity (2024–2026)</li>
+
+        </ul>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Social Media Associate & Co-Owner</h3>
+
+        <p><strong>Crunchiezz (2022 - 2023)</strong></p>
+
+        <ul>
+
+            <li>Managed business social media accounts</li>
+
+            <li>Handled customer orders and engagement</li>
+
+            <li>Boosted sales through marketing strategies</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2>🛠 Skills</h2>
+
+    <div class="card">
+
+        <ul>
+
+            <li>Customer Service & Communication</li>
+
+            <li>Healthcare Account Management</li>
+
+            <li>Microsoft Office & CRM Tools</li>
+
+            <li>Time Management & Multitasking</li>
+
+            <li>Leadership & Team Collaboration</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="achievements">
+
+    <h2>🏆 Achievements</h2>
+
+    <div class="card">
+
+        <ul>
+
+            <li>Cum Laude Graduate</li>
+
+            <li>CHED Scholar (4 Years)</li>
+
+            <li>Multiple Top Performer Awards (2024–2026)</li>
+
+            <li>Dean’s Lister</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>📞 Contact</h2>
+
+    <div class="card">
+
+        <p>Email: kingruben.delossantos@gmail.com</p>
+
+        <p>Phone: 0999-884-9598</p>
+
+        <p>Location: Bulacan, Philippines</p>
+
+        <a href="mailto:kingruben.delossantos@gmail.com" class="btn">Email Me</a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 King Ruben Delos Santos</p>
+
+</footer>
+
+</body>
+
+</html>
